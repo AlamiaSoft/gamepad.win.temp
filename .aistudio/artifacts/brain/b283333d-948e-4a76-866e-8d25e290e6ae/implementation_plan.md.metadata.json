@@ -1,0 +1,6 @@
+{
+  "summary": "Added Modular Asset Remixing & Export/Import (worlds/backgrounds, actor sprites/Vector Rigs, procedural audio/music patches, and rule packs) across Milestone 2 (D1 arcade_assets table + portable asset JSON) and Milestone 4 (Creator Studio Asset Workshop).",
+  "updatedAt": "2026-12-10T11:33:43.692516701Z",
+  "requestFeedback": true,
+  "userFacing": true
+}
